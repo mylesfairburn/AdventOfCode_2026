@@ -10,8 +10,8 @@ The Elves need supplies by **December 12th**, so this year there are 12 days of 
 |-----|--------|:------:|:------:|
 | 1 | [Dusty Shed](Day1/) | ⭐ | ⭐ |
 | 2 | [Fulminating Farmland](Day2/) | ⭐ | ⭐ |
-| 3 | | | |
-| 4 | | | |
+| 3 | [Foggy Forest](Day3/)| ⭐ | ⭐ |
+| 4 | [PerilousPier](Day4/)| ⭐ | ⭐ |
 | 5 | | | |
 | 6 | | | |
 | 7 | | | |
